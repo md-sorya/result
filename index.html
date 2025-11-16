@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نتائج الطلاب - مؤسسة عائشة بخيت التعليمية الخاصة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <img src="logo.png" alt="شعار المدرسة" id="schoolLogo">
+        <h1>مؤسسة عائشة بخيت التعليمية الخاصة</h1>
+    </div>
+
+    <div class="controls">
+        <label for="stage">اختر المرحلة:</label>
+        <select id="stage">
+            <option value="">-- اختر المرحلة --</option>
+            <option value="ابتدائي">ابتدائي</option>
+            <option value="متوسط">متوسط</option>
+            <option value="ثانوي">ثانوي</option>
+        </select>
+
+        <label for="level" id="levelLabel" style="display:none;">اختر الصف:</label>
+        <select id="level" style="display:none;">
+            <option value="">-- اختر الصف --</option>
+            <option value="الأول الثانوي">الأول الثانوي</option>
+            <option value="الثالث الثانوي">الثالث الثانوي</option>
+        </select>
+    </div>
+
+    <div class="searchForm" id="searchForm" style="display:none;">
+        <input type="text" id="studentName" placeholder="اسم الطالب الثلاثي">
+        <input type="text" id="motherName" placeholder="اسم الوالدة الثلاثي">
+        <button id="searchBtn">بحث</button>
+    </div>
+
+    <div class="results" id="results" style="display:none;">
+        <!-- تظهر النتائج هنا -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
